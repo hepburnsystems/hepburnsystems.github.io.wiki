@@ -1,6 +1,7 @@
-This app allows the user to display Hotspot Codes for visitors in a self-service fashion.
+### ## This app allows the user to display Hotspot Codes for visitors in a self-service fashion.
 
-When launching the app for the first time, head to the settings page and setup the following:
+# Settings
+### When launching the app for the first time, head to the settings page and setup the following:
 
 - URL: This is the URL of the Unifi Controller. For UDM-Pro devices, you only have to specify the URL, no port number is needed. For controllers running on self-hosted hardware, you will need to enter the port number.
 - Username: Enter in a username for an admin account that has permission to the Hotspot area.
@@ -15,6 +16,8 @@ When launching the app for the first time, head to the settings page and setup t
 - Test API: This runs a quick command to check if the system can get vouchers. You will see a list of voucher details if the call is successful.
 
 ![Settings](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/7281d9ea-9a1d-49a1-b45d-2d8c5cfcb772)
+
+# Landing Page
 
 There are three configurable buttons on the home page where you can set custom titles and set the duration of the vouchers:
 
