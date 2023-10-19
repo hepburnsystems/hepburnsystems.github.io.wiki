@@ -1,7 +1,7 @@
-### ## This app allows the user to display Hotspot Codes for visitors in a self-service fashion.
+This app allows the user to display Hotspot Codes for visitors in a self-service fashion.
 
 # Settings
-### When launching the app for the first time, head to the settings page and setup the following:
+When launching the app for the first time, head to the settings page and setup the following:
 
 - URL: This is the URL of the Unifi Controller. For UDM-Pro devices, you only have to specify the URL, no port number is needed. For controllers running on self-hosted hardware, you will need to enter the port number.
 - Username: Enter in a username for an admin account that has permission to the Hotspot area.
@@ -23,6 +23,8 @@ There are three configurable buttons on the home page where you can set custom t
 
 
 ![1290x2796bb](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/c0bce399-0e23-40f3-986c-cd6206b1b68f)
+
+# Print Page
 
 When a user chooses to print a voucher, you will see a new page displaying a QR Code for the configured guest network, the title of the voucher, a logo if uploaded and the voucher code:
 
