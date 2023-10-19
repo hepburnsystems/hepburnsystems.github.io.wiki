@@ -4,6 +4,7 @@ This app allows the user to display Hotspot Codes for visitors in a self-service
 When launching the app for the first time, head to the settings page and setup the following:
 
 ## API Settings Tab
+The different settings are:
 - URL: This is the URL of the Unifi Controller. For UDM-Pro devices, you only have to specify the URL, no port number is needed. For controllers running on self-hosted hardware, you will need to enter the port number.
 - Username: Enter in a username for an admin account that has permission to the Hotspot area.
 - Password: Password for the above account.
