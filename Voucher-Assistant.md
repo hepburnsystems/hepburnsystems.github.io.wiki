@@ -1,0 +1,26 @@
+This app allows the user to display Hotspot Codes for visitors in a self-service fashion.
+
+When launching the app for the first time, head to the settings page and setup the following:
+
+- URL: This is the URL of the Unifi Controller. For UDM-Pro devices, you only have to specify the URL, no port number is needed. For controllers running on self-hosted hardware, you will need to enter the port number.
+- Username: Enter in a username for an admin account that has permission to the Hotspot area.
+- Password: Password for the above account.
+- Site ID: this is the ID of the site you are managing. In most cases this will be 'default' (without quotes)
+- Name of Network: For the QR Code to work properly, you must enter the Wi-Fi SSID here that guests are connecting to.
+- Password Protected: This won't need to be on for Guest Networks that use a voucher based authentication.
+- Encryption: If you have a password, then choose the appropriate encryption mode for your Wi-Fi network.
+- Password: Password for the Wi-Fi network mentioned above.
+
+- Use the Test Credentials button to make sure that the account can login.
+- Test API: This runs a quick command to check if the system can get vouchers. You will see a list of voucher details if the call is successful.
+
+![Settings](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/7281d9ea-9a1d-49a1-b45d-2d8c5cfcb772)
+
+There are three configurable buttons on the home page where you can set custom titles and set the duration of the vouchers:
+
+
+![1290x2796bb](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/c0bce399-0e23-40f3-986c-cd6206b1b68f)
+
+When a user chooses to print a voucher, you will see a new page displaying a QR Code for the configured guest network, the title of the voucher, a logo if uploaded and the voucher code:
+
+![Print page](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/95f108c0-3203-4aa6-9bc6-1ed96e5250c2)
