@@ -24,12 +24,17 @@ This page controls the colours and titles of the landing page buttons. You can e
 
 ![23-10-19 19-12-02 0308](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/18248e29-af56-46f4-9499-ebcda9d19699)
 
+## Voucher Management
+
+From this page you can create new batches of vouchers, clear the printed voucher list and set a password to protect your settings area.
+### Clear Voucher List
+- Since users can print their own code, you don't want to display a code that has been printed and used later. The app keeps track of printed codes so that it doesn't display them. If you have codes that have been printed out and lost or unused, you can clear this list and the app will display them again.
 
 # Landing Page
 
 There are three configurable buttons on the home page where you can set custom titles and set the duration of the vouchers:
 
-In the sample image below you can see that there are three buttons, Hour, Day, Month.
+In the sample image below you can see that there are three buttons, 30mins, Day, Month.
 ![1290x2796bb](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/c0bce399-0e23-40f3-986c-cd6206b1b68f)
 
 # Print Page
