@@ -31,6 +31,8 @@ From this page you can create new batches of vouchers, clear the printed voucher
 ### Clear Voucher List
 - Since users can print their own code, you don't want to display a code that has been printed and used later. The app keeps track of printed codes so that it doesn't display them. If you have codes that have been printed out and lost or unused, you can clear this list and the app will display them again.
 
+![23-10-19 19-16-56 0309](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/f411197f-38e0-40c3-9279-f7dca53bf1bc)
+
 # Landing Page
 
 There are three configurable buttons on the home page where you can set custom titles and set the duration of the vouchers:
