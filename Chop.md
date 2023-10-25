@@ -17,3 +17,4 @@ As you save more Meal Lists, you will be able to see them on the home page. From
 If you have access to an SFTP server, you can connect this app to it to save your Meal Lists and Shopping list. This allows you to share your list with someone else.
 To access the Cloud Feature, from the home page press the cloud symbol on the top left.
 Within this window, fill in the details for your SFTP server. Afterwards you can upload your Meal Lists and Shopping lists.
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/67a9fbc0-ae64-49be-9784-183547c927a1" width="500" height="1000">
