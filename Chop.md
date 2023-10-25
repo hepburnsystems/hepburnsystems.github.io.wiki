@@ -10,3 +10,10 @@ The app opens on the shopping list home page. Here you can see items saved in yo
 - Here you can name your new Meal List and add items. For example; "Pizza", then add: Pizza Dough, Pepperoni, Mozzarella, Mushrooms, Tomato Paste, etc.
 - Save the Meal List on the top right.
 ![23-10-25 15-53-27 0319](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/638b6a93-d00e-4691-a2ac-6f58535488aa)
+
+As you save more Meal Lists, you will be able to see them on the home page. From there you can scroll through them to get insipration for your next weeks shopping!
+
+# Cloud Feature
+If you have access to an SFTP server, you can connect this app to it to save your Meal Lists and Shopping list. This allows you to share your list with someone else.
+To access the Cloud Feature, from the home page press the cloud symbol on the top left.
+Within this window, fill in the details for your SFTP server. Afterwards you can upload your Meal Lists and Shopping lists.
