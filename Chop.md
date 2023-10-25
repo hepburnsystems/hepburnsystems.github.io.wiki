@@ -1,1 +1,1 @@
-j
+Create Meal Lists within this app to help you plan your shopping list.
