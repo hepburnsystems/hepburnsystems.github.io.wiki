@@ -13,6 +13,10 @@ The app opens on the shopping list home page. Here you can see items saved in yo
 
 As you save more Meal Lists, you will be able to see them on the home page. From there you can scroll through them to get insipration for your next weeks shopping!
 
+# Editing Meal Lists
+
+Just head over to the Meal List window, then tap on the existing Meal List name, swipe to delete any items that you want to remove and use the text box at the bottom on the screen to add new items.
+
 # Cloud Feature
 If you have access to an SFTP server, you can connect this app to it to save your Meal Lists and Shopping list. This allows you to share your list with someone else.
 To access the Cloud Feature, from the home page press the cloud symbol on the top left.
