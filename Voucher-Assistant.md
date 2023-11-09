@@ -44,4 +44,4 @@ In the sample image below you can see that there are three buttons, 30mins, Day,
 
 When a user chooses to print a voucher, you will see a new page displaying a QR Code for the configured guest network, the title of the voucher, a logo if uploaded and the voucher code:
 
-![Print page](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/95f108c0-3203-4aa6-9bc6-1ed96e5250c2)
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/95f108c0-3203-4aa6-9bc6-1ed96e5250c2" width="450" height="1000">
