@@ -17,7 +17,7 @@ The different settings are:
 - Use the Test Credentials button to make sure that the account can login.
 - Test API: This runs a quick command to check if the system can get vouchers. You will see a list of voucher details if the call is successful.
 
-![Settings](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/7281d9ea-9a1d-49a1-b45d-2d8c5cfcb772)
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/7281d9ea-9a1d-49a1-b45d-2d8c5cfcb772" width="450" height="1000">
 
 ## Customisation Tab
 
