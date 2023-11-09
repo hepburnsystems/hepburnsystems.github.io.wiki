@@ -23,7 +23,7 @@ The different settings are:
 
 This page controls the colours and titles of the landing page buttons. You can enter in a title, then in the text box next to each button enter the corresponding duration of voucher. So if the first button is to print off Hour Codes, you'd set the title to "Hour" and then the duration in minutes to 60. Likewise, if the next button is for day codes, you enter the title of "Day" and then the duration of 1440.
 
-![23-10-19 19-12-02 0308](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/18248e29-af56-46f4-9499-ebcda9d19699)
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/148224471/18248e29-af56-46f4-9499-ebcda9d19699" width="450" height="1000">
 
 ## Voucher Management
 
@@ -31,14 +31,14 @@ From this page you can create new batches of vouchers, clear the printed voucher
 ### Clear Voucher List
 - Since users can print their own code, you don't want to display a code that has been printed and used later. The app keeps track of printed codes so that it doesn't display them. If you have codes that have been printed out and lost or unused, you can clear this list and the app will display them again.
 
-![23-10-19 19-16-56 0309](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/f411197f-38e0-40c3-9279-f7dca53bf1bc)
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/148224471/f411197f-38e0-40c3-9279-f7dca53bf1bc" width="450" height="1000">
 
 # Landing Page
 
 There are three configurable buttons on the home page where you can set custom titles and set the duration of the vouchers:
 
 In the sample image below you can see that there are three buttons, 30mins, Day, Month.
-![1290x2796bb](https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/c0bce399-0e23-40f3-986c-cd6206b1b68f)
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/148224471/c0bce399-0e23-40f3-986c-cd6206b1b68f" width="450" height="1000">
 
 # Print Page
 
