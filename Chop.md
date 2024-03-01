@@ -10,8 +10,8 @@ The app opens on the shopping list home page. Here you can see items saved in yo
 - You will be taken to the Meal List view, on the top right, press the plus button.
 - Here you can name your new Meal List and add items. For example; "Pizza", then add: Pizza Dough, Pepperoni, Mozzarella, Mushrooms, Tomato Paste, etc.
 - Save the Meal List on the top right.
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/1a8b5a2e-38e7-4e27-bf81-25cf5401e474" width="450" height="1000">
 
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/b7b0abb2-28a4-4574-bba0-28322812b9ab" width="450" height="1000">
 
 As you save more Meal Lists, you will be able to see them on the home page. From there you can scroll through them to get insipration for your next weeks shopping!
 
