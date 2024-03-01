@@ -22,6 +22,7 @@ Just head over to the Meal List window, then tap on the existing Meal List name,
 # Adding Categories
 
 You can add categories to the app by either using the Category section button on the home screen at the bottom, or when you create a new meal.
+
 <img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/cd14ba4e-de83-42ab-b95c-3c1ed3acd2a2)" width="450" height="1000">
 
 # Cloud Feature
