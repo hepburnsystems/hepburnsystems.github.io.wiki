@@ -29,19 +29,19 @@ You can add categories to the app by either using the Category section button on
 
 If you need to change lots of Ingredients/Items categories, then navigate to the Bulk Category section. From here, select the new Category that the item should have, and tap each item to update it's category
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/aca1462a-1c1a-40cf-a9f2-feaf34cd620f" "width="450" height="1000">
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/aca1462a-1c1a-40cf-a9f2-feaf34cd620f" width="450" height="1000">
 
 # Deleting Categories
 
 If you wish to delete a category, swipe it to the left in the Category Table View. You will have to pick a new category for the items within that old category to be changed to.
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/5da7b125-16e2-496f-b1c9-196de4ae5e85" "width="450" height="1000">
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/5da7b125-16e2-496f-b1c9-196de4ae5e85" width="450" height="1000">
 
 # Weekday settings and meal timings
 
 You can plan meals for the following: Sunday -> Saturday, Breakfast, Lunch and Supper. If you don't need any of those timings, then you can turn them off in the Weekday settings within the main settings of the app:
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/a524d5b7-6e8f-404b-aaba-829192dcba02" "width="450" height="1000">
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/a524d5b7-6e8f-404b-aaba-829192dcba02" width="450" height="1000">
 
 
 # Cloud Feature
