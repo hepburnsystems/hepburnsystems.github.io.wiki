@@ -19,10 +19,13 @@ As you save more Meal Lists, you will be able to see them on the home page. From
 
 Just head over to the Meal List window, then tap on the existing Meal List name, swipe to delete any items that you want to remove and use the text box at the bottom on the screen to add new items.
 
+# Adding Categories
+
+You can add categories to the app by either using the Category section button on the home screen at the bottom, or when you create a new meal.
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/cd14ba4e-de83-42ab-b95c-3c1ed3acd2a2)" width="450" height="1000">
+
 # Cloud Feature
 If you have access to an SFTP server, you can connect this app to it to save your Meal Lists and Shopping list. This allows you to share your list with someone else.
 To access the Cloud Feature, from the home page press the cloud symbol on the top left.
 Within this window, fill in the details for your SFTP server. Afterwards you can upload your Meal Lists and Shopping lists.
-
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/a37078e0-b2f1-4057-8812-7d39985e214f" width="450" height="1000">
 
