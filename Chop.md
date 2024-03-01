@@ -25,6 +25,13 @@ You can add categories to the app by either using the Category section button on
 
 <img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/cd14ba4e-de83-42ab-b95c-3c1ed3acd2a2)" width="450" height="1000">
 
+#Bulk Changing categories
+
+If you need to change lots of Ingredients/Items categories, then navigate to the Bulk Category section. From here, select the new Category that the item should have, and tap each item to update it's category
+
+<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/aca1462a-1c1a-40cf-a9f2-feaf34cd620f" "width="450" height="1000">
+
+
 # Cloud Feature
 If you have access to an SFTP server, you can connect this app to it to save your Meal Lists and Shopping list. This allows you to share your list with someone else.
 To access the Cloud Feature, from the home page press the cloud symbol on the top left.
