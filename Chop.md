@@ -25,7 +25,7 @@ Just head over to the Meal List window, then tap on the existing Meal List name,
 ## Adding Categories
 You can add categories to the app using the Category section button on the home screen at the bottom, or when you create a new meal.
 
-<img src="https://github.com/user-attachments/assets/f8e47a6c-6b3b-4cc8-b552-22ade03cd242)" width="450" height="1000">
+<img src="https://github.com/user-attachments/assets/f8e47a6c-6b3b-4cc8-b552-22ade03cd242" width="450" height="1000">
 
 
 ## Deleting Categories
