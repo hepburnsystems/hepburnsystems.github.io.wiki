@@ -1,47 +1,95 @@
-This app allows the user to display Hotspot Codes for visitors in a self-service fashion.
+# UniFi Voucher Assistant
 
-# Settings
-When launching the app for the first time, head to the settings page and setup the following:
+This app provides a self-service interface for distributing UniFi Hotspot voucher codes to visitors. It supports both Legacy UniFi Controllers and UniFi OS Consoles.
 
-## API Settings Tab
-The different settings are:
-- URL: This is the URL of the Unifi Controller. For UDM-Pro devices, you only have to specify the URL, no port number is needed. For controllers running on self-hosted hardware, you will need to enter the port number.
-- Username: Enter in a username for an admin account that has permission to the Hotspot area.
-- Password: Password for the above account.
-- Site ID: this is the ID of the site you are managing. In most cases this will be 'default' (without quotes)
-- Name of Network: For the QR Code to work properly, you must enter the Wi-Fi SSID here that guests are connecting to.
-- Password Protected: This won't need to be on for Guest Networks that use a voucher based authentication.
-- Encryption: If you have a password, then choose the appropriate encryption mode for your Wi-Fi network.
-- Password: Password for the Wi-Fi network mentioned above.
+## First Launch & Setup
 
-- Use the Test Credentials button to make sure that the account can login.
-- Test API: This runs a quick command to check if the system can get vouchers. You will see a list of voucher details if the call is successful.
+When launching the app for the first time, you'll be guided through an onboarding process that helps you:
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/7281d9ea-9a1d-49a1-b45d-2d8c5cfcb772" width="450" height="1000">
+- Configure your UniFi Controller connection
+- Create your first voucher button
+- Set up WiFi network details (optional)
+- Configure voucher timeout settings
+- Enable settings protection (optional)
 
-## Customisation Tab
+## Settings
 
-This page controls the colours and titles of the landing page buttons. You can enter in a title, then in the text box next to each button enter the corresponding duration of voucher. So if the first button is to print off Hour Codes, you'd set the title to "Hour" and then the duration in minutes to 60. Likewise, if the next button is for day codes, you enter the title of "Day" and then the duration of 1440.
+### Connection Settings
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/18248e29-af56-46f4-9499-ebcda9d19699" width="450" height="1000">
+- **Controller URL:** The URL of your UniFi Controller  
+  - For UniFi OS Consoles (UDM-Pro/SE, etc.): Just enter the URL  
+  - For Legacy Controllers: Include the port number if required
+- **Port:** Optional, for Legacy Controllers that use non-standard ports
+- **Use HTTPS:** Toggle between HTTP and HTTPS connections
+- **Username:** Admin account with voucher management permissions  
+  - For Legacy Controllers: Use an admin account  
+  - For UniFi OS: Create a local admin account (MFA not supported)
+- **Password:** Account password
+- **Site ID:** Usually 'default' unless managing multiple sites
 
-## Voucher Management
+⚠️ **Important Note:** Starting July 2024, UniFi cloud accounts will require MFA. Create a local admin account without MFA to ensure uninterrupted access.
 
-From this page you can create new batches of vouchers, clear the printed voucher list and set a password to protect your settings area.
-### Clear Voucher List
-- Since users can print their own code, you don't want to display a code that has been printed and used later. The app keeps track of printed codes so that it doesn't display them. If you have codes that have been printed out and lost or unused, you can clear this list and the app will display them again.
+### Voucher Buttons
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/f411197f-38e0-40c3-9279-f7dca53bf1bc" width="450" height="1000">
+Create customizable voucher buttons with:
 
-# Landing Page
+- Custom titles
+- Duration (minutes, hours, or days)
+- Background colors
+- Text colors
+- Optional WiFi network linking
 
-There are three configurable buttons on the home page where you can set custom titles and set the duration of the vouchers:
+### WiFi Networks
 
-In the sample image below you can see that there are three buttons, 30mins, Day, Month.
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/c0bce399-0e23-40f3-986c-cd6206b1b68f" width="450" height="1000">
+Configure multiple WiFi networks with:
 
-# Print Page
+- Network name
+- SSID
+- Encryption type (None, WPA, WPA2, WPA3)
+- Password (if required)
+- Hidden network option
 
-When a user chooses to print a voucher, you will see a new page displaying a QR Code for the configured guest network, the title of the voucher, a logo if uploaded and the voucher code:
+### Security & Management
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/95f108c0-3203-4aa6-9bc6-1ed96e5250c2" width="450" height="1000">
+- **Settings Protection:** Password-protect access to settings
+- **Voucher Timeout:** Optionally hide used/shown vouchers
+- **Clear Shown Vouchers:** Reset the list of displayed vouchers
+- **Custom Logo:** Upload your organization's logo
+- **Welcome Message:** Customize the greeting text
+
+## Home Screen
+
+The main screen displays:
+
+- Connection status indicator
+- Your custom logo (if set)
+- Welcome message (if enabled)
+- Customized voucher buttons
+- Shows available voucher count
+- Linked network name (if configured)
+- Color-coded for easy identification
+
+## Voucher Display
+
+When a voucher is selected, the app shows:
+
+- QR code for easy network connection
+- Voucher code in large, clear text
+- Duration information
+- Network details (if configured)
+- Your custom logo
+- Share button for sending voucher details
+
+## Additional Features
+
+- Pull-to-refresh for updating voucher availability
+- Batch voucher creation
+- Dark mode support
+- iPad optimization
+- Migration support from previous versions
+
+## System Requirements
+
+- iOS 15.0 or later
+- iPadOS 15.0 or later
+- Compatible with all UniFi OS Consoles and Legacy Controllers
