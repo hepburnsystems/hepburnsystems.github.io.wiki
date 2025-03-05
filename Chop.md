@@ -14,7 +14,8 @@ The app opens on the shopping list home page. Here you can see items saved in yo
 - Here you can name your new Meal List and add items. For example; "Pizza", then add: Pizza Dough, Pepperoni, Mozzarella, Mushrooms, Tomato Paste, etc.
 - Save the Meal List on the top right.
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/b7b0abb2-28a4-4574-bba0-28322812b9ab" width="450" height="1000">
+<img src="https://github.com/user-attachments/assets/e6f819e4-3eda-4331-b110-0910dd288a77" width="450" height="1000">
+
 
 As you save more Meal Lists, you will be able to see them on the home page. From there you can scroll through them to get inspiration for your next week's shopping!
 
@@ -24,19 +25,23 @@ Just head over to the Meal List window, then tap on the existing Meal List name,
 ## Adding Categories
 You can add categories to the app using the Category section button on the home screen at the bottom, or when you create a new meal.
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/cd14ba4e-de83-42ab-b95c-3c1ed3acd2a2)" width="450" height="1000">
+<img src="https://github.com/user-attachments/assets/f8e47a6c-6b3b-4cc8-b552-22ade03cd242)" width="450" height="1000">
+
 
 ## Deleting Categories
 If you wish to delete a category, swipe it to the left in the Category Table View. You will have to pick a new category for the items within that old category to be changed to.
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/5da7b125-16e2-496f-b1c9-196de4ae5e85" width="450" height="1000">
+<img src="https://github.com/user-attachments/assets/7be366fb-d57e-43f6-905f-cb4e9d2113ba" width="450" height="1000">
 
 ## Weekday Settings and Meal Timings
+
 You can plan meals for the following: Sunday -> Saturday, Breakfast, Lunch and Supper. If you don't need any of those timings, then you can turn them off in the Weekday settings within the main settings of the app:
 
-<img src="https://github.com/hepburnsystems/hepburnsystems.github.io/assets/148224471/a524d5b7-6e8f-404b-aaba-829192dcba02" width="450" height="1000">
+<img src="https://github.com/user-attachments/assets/89583636-71a3-44aa-8ce0-d35492f3dda9" width="450" height="1000">
+<img src="https://github.com/user-attachments/assets/977e6b5f-7afb-43e6-a6e3-1e13f76aaefe" width="450" height="1000">
 
 ## Cloud Feature
+
 If you have access to an SFTP server, you can connect this app to it to save your Meal Lists and Shopping list. This allows you to share your list with someone else.
 To access the Cloud Feature, from the home page press the cloud symbol on the top left.
 Within this window, fill in the details for your SFTP server. Afterwards you can upload your Meal Lists and Shopping lists.
